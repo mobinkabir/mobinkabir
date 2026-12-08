@@ -3,9 +3,8 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1F,45:123B73,100:06B6D4&height=220&section=header&text=Mobin%20Kabir&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=WEB%20DEVELOPER%20%E2%80%A2%20DIGITAL%20PRODUCT%20CREATOR&descAlignY=59&descSize=15" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=680&lines=I+turn+ideas+into+useful+digital+experiences.;I+care+about+the+details+behind+great+products.;Design+%2B+Development+%2B+Continuous+Learning." alt="Intro animation" />
-</a>
+<p><strong>Turning ideas into useful digital experiences.</strong></p>
+<p><sub>DESIGN&nbsp;&nbsp;·&nbsp;&nbsp;DEVELOPMENT&nbsp;&nbsp;·&nbsp;&nbsp;CONTINUOUS LEARNING</sub></p>
 
 <br/>
 
