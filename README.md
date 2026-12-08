@@ -20,16 +20,8 @@ I enjoy designing and building useful digital experiences — from websites and 
 ![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-7B61FF?style=for-the-badge&logo=figma&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![IT Support](https://img.shields.io/badge/IT_Support-2E8B57?style=for-the-badge&logo= windows&logoColor=white)
+![IT Support](https://img.shields.io/badge/IT_Support-2E8B57?style=for-the-badge&logo=windows&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-34495E?style=for-the-badge&logo=cisco&logoColor=white)
-
-## 📌 Featured Projects
-
-### [Digital Business Card](https://github.com/mobinkabir/digital-business-card)
-A digital business card project focused on presenting professional contact information in a simple, accessible format.
-
-### [CompTIA Course](https://github.com/mobinkabir/comptia-course)
-A learning-focused repository related to IT fundamentals and CompTIA certification topics.
 
 ## 🌐 Find Me Online
 
