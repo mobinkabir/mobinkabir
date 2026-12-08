@@ -1,36 +1,36 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0C&height=190&section=header&text=MOBIN%20KABIR&fontSize=58&fontColor=F4EBDD&fontAlignY=43&desc=WEB%20DEVELOPER%20%20%2F%20%20DIGITAL%20PRODUCT%20CREATOR&descSize=14&descColor=E6A15A&descAlignY=72" />
+<img width="100%" src="./assets/profile-banner.svg" alt="Mobin Kabir — Web Developer and Digital Product Creator" />
 
 <br/>
 
-**Thoughtful design. Practical technology. Digital experiences that matter.**
+### Thoughtful design. Practical technology. Digital experiences that matter.
 
 <br/>
 
-<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/WEBSITE-mobinkabir.ir-E6A15A?style=flat-square&labelColor=252321" alt="Website" /></a>
+<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/WEBSITE-Visit%20Portfolio-E6A15A?style=for-the-badge&labelColor=252321" alt="Website" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&labelColor=252321" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-0A66C2?style=for-the-badge&labelColor=252321" alt="LinkedIn" /></a>
 
 </div>
 
 ---
 
-## ABOUT
+## ✦ THE PERSON BEHIND THE WORK
 
 I'm **Mobin Kabir** — a web developer and digital product creator interested in building digital experiences that are clear, useful, and well-crafted.
 
 I enjoy connecting **design, development, and problem-solving**: understanding an idea, shaping its interface, building the solution, and improving it over time.
 
-## AREAS OF FOCUS
+## ✦ WHAT I DO
 
-| 01 — WEB & DIGITAL | 02 — DESIGN & EXPERIENCE | 03 — IT & SYSTEMS |
-|:---|:---|:---|
-| Website development | UI/UX thinking | IT support |
-| WordPress & PHP | Interface design | Computer systems |
-| Digital products | Visual communication | Networking |
+<div align="center">
 
-## TOOLS & TECHNOLOGIES
+<img width="100%" src="./assets/focus-areas.svg" alt="Web and digital products, design and UX, IT and systems" />
+
+</div>
+
+## ✦ MY TOOLKIT
 
 <div align="center">
 
@@ -38,28 +38,54 @@ I enjoy connecting **design, development, and problem-solving**: understanding a
 
 </div>
 
-<p align="center"><sub>Tools I use and continue to explore as I build and learn.</sub></p>
+<p align="center"><sub>Technologies and tools I work with and continue to explore.</sub></p>
 
 ---
 
-## WHAT MATTERS TO ME
+## ✦ MY APPROACH
 
-**Useful over complicated.  
-Clear over crowded.  
-Progress over perfection.**
+<table>
+<tr>
+<td width="33%" align="center">
 
-I believe good digital work should solve a real problem, feel intuitive to use, and be built with care.
+### 01
 
-## LET'S CONNECT
+**USEFUL**
+
+Solve a real problem.
+
+</td>
+<td width="33%" align="center">
+
+### 02
+
+**CLEAR**
+
+Keep the experience simple.
+
+</td>
+<td width="33%" align="center">
+
+### 03
+
+**BETTER**
+
+Improve with every iteration.
+
+</td>
+</tr>
+</table>
+
+## ✦ LET'S CONNECT
 
 <div align="center">
 
-<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/VISIT_MY_WEBSITE-E6A15A?style=for-the-badge&labelColor=252321" alt="Visit my website" /></a>
+<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/EXPLORE_MY_WEBSITE-E6A15A?style=for-the-badge&labelColor=252321" alt="Explore my website" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&labelColor=252321" alt="Connect on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/FIND_ME_ON_LINKEDIN-0A66C2?style=for-the-badge&labelColor=252321" alt="Find me on LinkedIn" /></a>
 
 <br/><br/>
 
-<sub>Thanks for visiting. Feel free to explore my repositories or get in touch.</sub>
+<sub>Thanks for visiting. Explore my repositories or get in touch to build something meaningful.</sub>
 
 </div>
