@@ -7,7 +7,9 @@
 <rect x="812" y="12" width="376" height="206" rx="16" fill="url(#a)" stroke="#6b4a36"/>
 </g>
 <g fill="url(#o)">
-<circle cx="58" cy="62" r="22"/><circle cx="458" cy="62" r="22"/><circle cx="858" cy="62" r="22"/>
+<circle cx="58" cy="62" r="22"><animate attributeName="r" values="20;23;20" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="458" cy="62" r="22"><animate attributeName="r" values="20;23;20" dur="3s" begin=".7s" repeatCount="indefinite"/></circle>
+<circle cx="858" cy="62" r="22"><animate attributeName="r" values="20;23;20" dur="3s" begin="1.4s" repeatCount="indefinite"/></circle>
 </g>
 <g fill="#211915" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" text-anchor="middle">
 <text x="58" y="69">01</text><text x="458" y="69">02</text><text x="858" y="69">03</text>
@@ -18,5 +20,9 @@
 <g fill="#d6d3d1" font-family="Arial, Helvetica, sans-serif" font-size="17">
 <text x="38" y="158">Websites · WordPress · PHP</text><text x="438" y="158">Interfaces · UI/UX · Visuals</text><text x="838" y="158">IT Support · Hardware · Networks</text>
 </g>
-<g stroke="url(#o)" stroke-width="3" stroke-linecap="round"><path d="M38 187h72"/><path d="M438 187h72"/><path d="M838 187h72"/></g>
+<g stroke="url(#o)" stroke-width="3" stroke-linecap="round">
+<path d="M38 187h72"><animate attributeName="stroke-width" values="2;5;2" dur="3s" repeatCount="indefinite"/></path>
+<path d="M438 187h72"><animate attributeName="stroke-width" values="2;5;2" dur="3s" begin=".7s" repeatCount="indefinite"/></path>
+<path d="M838 187h72"><animate attributeName="stroke-width" values="2;5;2" dur="3s" begin="1.4s" repeatCount="indefinite"/></path>
+</g>
 </svg>
