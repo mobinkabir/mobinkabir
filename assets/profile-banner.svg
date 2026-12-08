@@ -2,14 +2,25 @@
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset=".58" stop-color="#25201d"/><stop offset="1" stop-color="#3b241b"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f2b36d"/><stop offset="1" stop-color="#f07848"/></linearGradient>
+  <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f2b36d" stop-opacity="0"/><stop offset=".5" stop-color="#f2b36d" stop-opacity=".24"/><stop offset="1" stop-color="#f2b36d" stop-opacity="0"/></linearGradient>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".055" stroke-width="1"/></pattern>
   <filter id="glow"><feGaussianBlur stdDeviation="24"/></filter>
 </defs>
 <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
 <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
-<circle cx="1000" cy="85" r="130" fill="#e87948" opacity=".16" filter="url(#glow)"/>
+<circle cx="1000" cy="85" r="130" fill="#e87948" opacity=".16" filter="url(#glow)">
+  <animate attributeName="opacity" values=".10;.24;.10" dur="5s" repeatCount="indefinite"/>
+</circle>
 <circle cx="1040" cy="110" r="76" fill="none" stroke="#f2b36d" stroke-opacity=".35"/>
 <circle cx="1040" cy="110" r="52" fill="none" stroke="#f2b36d" stroke-opacity=".28"/>
+<g transform="translate(1040 110)">
+  <ellipse cx="0" cy="0" rx="94" ry="31" fill="none" stroke="#f2b36d" stroke-opacity=".6" stroke-width="1.5" transform="rotate(-28)">
+    <animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="24s" repeatCount="indefinite"/>
+  </ellipse>
+  <circle cx="82" cy="-42" r="5" fill="#f2b36d">
+    <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+</g>
 <path d="M820 280 C900 220 980 310 1160 210" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".65"/>
 <path d="M850 300 C940 240 1020 330 1180 235" fill="none" stroke="#f2b36d" stroke-width="1" opacity=".25"/>
 <rect x="72" y="58" width="6" height="238" rx="3" fill="url(#accent)"/>
@@ -17,5 +28,8 @@
 <text x="114" y="194" fill="#f2b36d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">WEB DEVELOPER  /  DIGITAL PRODUCT CREATOR</text>
 <text x="114" y="245" fill="#d6d3d1" font-family="Arial, Helvetica, sans-serif" font-size="20">Design-minded. Technology-driven. Always learning.</text>
 <rect x="114" y="278" width="150" height="3" rx="2" fill="url(#accent)"/>
+<rect x="-250" y="0" width="180" height="360" fill="url(#scan)" opacity=".55" transform="skewX(-18)">
+  <animate attributeName="x" values="-300;1450" dur="9s" repeatCount="indefinite"/>
+</rect>
 <text x="1090" y="315" fill="#f8f2e9" opacity=".65" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" letter-spacing="3">PORTFOLIO / 2026</text>
 </svg>
