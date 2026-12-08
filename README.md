@@ -1,37 +1,86 @@
-# Hi, I'm Mobin Kabir 👋
+<!-- Header -->
+<div align="center">
 
-### Web Developer · Digital Product Creator · IT Support & Network Enthusiast
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=210&section=header&text=Mobin%20Kabir&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Developer%20%7C%20Digital%20Product%20Creator&descAlignY=60&descSize=17" />
 
-I enjoy designing and building useful digital experiences — from websites and user interfaces to practical tools that solve real-world problems. I’m interested in the full journey of a digital product: understanding the problem, shaping the experience, building the solution, and improving it over time.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+useful+digital+experiences;Turning+ideas+into+working+products;Design-minded.+Technology-driven.+Always+learning." alt="Typing SVG" />
+</a>
 
----
+<p>
+  <a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/Website-mobinkabir.ir-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mobinkabir&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-## 🚀 About Me
-
-- 💻 Focused on **web design, web development, and digital product creation**
-- 🎨 Interested in clean UI, thoughtful UX, and purposeful visual design
-- 🛠️ Exploring IT support, computer systems, and networking
-- 🌱 Always learning, experimenting, and improving through hands-on projects
-- 🤝 Open to collaboration, learning opportunities, and meaningful projects
-
-## 🧰 Areas of Interest
-
-![Web Development](https://img.shields.io/badge/Web_Development-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-7B61FF?style=for-the-badge&logo=figma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![IT Support](https://img.shields.io/badge/IT_Support-2E8B57?style=for-the-badge&logo=windows&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-34495E?style=for-the-badge&logo=cisco&logoColor=white)
-
-## 🌐 Find Me Online
-
-- 🌍 **Website:** [mobinkabir.ir](https://mobinkabir.ir)
-- 💼 **LinkedIn:** [linkedin.com/in/mobinkabir](https://www.linkedin.com/in/mobinkabir/)
+</div>
 
 ---
 
-### 💡 My Approach
+## 👨‍💻 About Me
 
-> Build with purpose. Keep learning. Make technology useful.
+I'm **Mobin Kabir** — a web developer and digital product creator interested in building practical, thoughtful, and user-friendly digital experiences.
 
-Thanks for visiting my profile! ⭐
+I enjoy working across the product journey: understanding a need, shaping the interface, developing the solution, and refining it through continuous learning.
+
+- 🌐 **Web:** Website design, development, and WordPress-based solutions
+- 🎨 **Design:** UI/UX thinking and clean, purposeful visual experiences
+- 🖥️ **IT:** Computer systems, IT support, and networking
+- 🌱 **Mindset:** Learn by building, improve through iteration
+- 🤝 **Open to:** Meaningful collaborations and interesting digital projects
+
+## 🧩 Focus Areas
+
+<div align="center">
+
+| DIGITAL PRODUCTS | DESIGN & EXPERIENCE | IT & INFRASTRUCTURE |
+|:---:|:---:|:---:|
+| Web Development | UI/UX Design | IT Support |
+| WordPress | Interface Design | Computer Systems |
+| PHP | Visual Design | Networking |
+
+</div>
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,wordpress,html,css,figma,windows&theme=dark" alt="Technologies and tools" />
+</p>
+
+<p align="center">
+  <sub>My toolkit evolves as I explore new technologies and build new things.</sub>
+</p>
+
+## 📊 GitHub Overview
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mobinkabir&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" alt="Mobin's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobinkabir&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=mobinkabir&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🌍 Find Me Online
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Explore_my_website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mobinkabir.ir)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mobinkabir/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 My Philosophy
+
+**Build with purpose. Design with care. Keep getting better.**
+
+<sub>Thanks for stopping by — feel free to explore my repositories and connect! ⭐</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:1D4ED8,100:0F172A&height=100&section=footer" />
+
+</div>
