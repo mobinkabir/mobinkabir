@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/profile-banner.svg" alt="Mobin Kabir — Web Developer and Digital Product Creator" />
+<img width="100%" src="./assets/profile-banner.gif" alt="Animated Mobin Kabir profile banner" />
 
 <br/>
 
