@@ -1,99 +1,123 @@
-<!-- ==================== HERO ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F1F,45:123B73,100:06B6D4&height=220&section=header&text=Mobin%20Kabir&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=WEB%20DEVELOPER%20%E2%80%A2%20DIGITAL%20PRODUCT%20CREATOR&descAlignY=59&descSize=15" />
-
-<p><strong>Turning ideas into useful digital experiences.</strong></p>
-<p><sub>DESIGN&nbsp;&nbsp;·&nbsp;&nbsp;DEVELOPMENT&nbsp;&nbsp;·&nbsp;&nbsp;CONTINUOUS LEARNING</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0C&height=190&section=header&text=MOBIN%20KABIR&fontSize=58&fontColor=F4EBDD&fontAlignY=43&desc=WEB%20DEVELOPER%20%20%2F%20%20DIGITAL%20PRODUCT%20CREATOR&descSize=14&descColor=E6A15A&descAlignY=72" />
 
 <br/>
 
-<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/PORTFOLIO-mobinkabir.ir-0B1220?style=for-the-badge&logo=googlechrome&logoColor=67E8F9" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<strong>Thoughtful design. Practical technology. Digital experiences that matter.</strong>
+
+<br/><br/>
+
+<a href="https://mobinkabir.ir"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20website-E6A15A?style=flat-square&labelColor=252321" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/mobinkabir/"><img src="https://img.shields.io/badge/LINKEDIN-Let's%20connect-0A66C2?style=flat-square&labelColor=252321" alt="LinkedIn" /></a>
 
 </div>
 
 ---
 
-<!-- ==================== INTRO ==================== -->
-## 01 / A little about me
-
-I'm **Mobin Kabir** — a web developer and digital product creator with an interest in the intersection of **technology, design, and practical problem-solving**.
-
-I enjoy the process behind a useful product: understanding the problem, shaping a clear experience, building the solution, and making it better with every iteration.
-
-- **Web & Products** — Website design, web development, and WordPress solutions
-- **Design** — UI/UX thinking and clean, purposeful interfaces
-- **IT & Systems** — Computer systems, IT support, and networking
-- **Growth** — Hands-on learning, experimentation, and continuous improvement
-
-## 02 / What I focus on
-
-<div align="center">
-
 <table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>🌐 Web & Digital</h3>
-      Website Development<br/>WordPress<br/>PHP
-    </td>
-    <td width="33%" align="center">
-      <h3>🎨 Design</h3>
-      UI/UX<br/>Interface Design<br/>Visual Communication
-    </td>
-    <td width="33%" align="center">
-      <h3>🖥️ IT & Systems</h3>
-      IT Support<br/>Computer Systems<br/>Networking
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+### THE PERSON BEHIND THE CODE
+
+I'm **Mobin Kabir** — a web developer and digital product creator interested in building digital experiences that are clear, useful, and well-crafted.
+
+I like connecting the dots between **design, development, and problem-solving**: from understanding an idea to shaping its interface and bringing it to life.
+
+</td>
+<td width="42%" valign="top">
+
+### CURRENT INTERESTS
+
+- Web development
+- Digital product creation
+- UI/UX and interface design
+- WordPress & PHP
+- IT support & networking
+
+</td>
+</tr>
 </table>
 
-</div>
+## WHAT I BRING TO THE TABLE
 
-## 03 / Tools in my workflow
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,php,wordpress,figma,windows&theme=dark" alt="HTML, CSS, PHP, WordPress, Figma and Windows" />
+**01 — BUILD**
+
+### Web & Products
+
+Creating and improving websites and digital products, with a focus on practical solutions and usability.
+
+</td>
+<td width="33%" valign="top">
+
+**02 — DESIGN**
+
+### Experience & UI
+
+Thinking through structure, visual hierarchy, and user experience to make interfaces feel clear and intuitive.
+
+</td>
+<td width="33%" valign="top">
+
+**03 — SUPPORT**
+
+### IT & Systems
+
+Exploring computer systems, troubleshooting, IT support, and networking.
+
+</td>
+</tr>
+</table>
+
+## THE TOOLKIT
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,php,wordpress,figma,windows&theme=light" alt="HTML, CSS, PHP, WordPress, Figma and Windows" />
 </p>
 
-<p align="center">
-  <sub>Tools and technologies I work with and continue to explore.</sub>
-</p>
+<sub>Technologies and tools I work with and continue to develop my skills in.</sub>
 
-## 04 / GitHub activity
+---
+
+## GITHUB, IN NUMBERS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mobinkabir&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobinkabir&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=mobinkabir&show_icons=true&hide_border=true&title_color=E6A15A&icon_color=E6A15A&text_color=E8E2D8&bg_color=0B0B0C&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mobinkabir&layout=compact&hide_border=true&title_color=E6A15A&text_color=E8E2D8&bg_color=0B0B0C" alt="Most used languages" />
 
 <br/>
 
-<img width="82%" src="https://streak-stats.demolab.com?user=mobinkabir&theme=tokyonight&hide_border=true&mode=weekly" alt="Contribution streak" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mobinkabir&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mobinkabir&bg_color=0B0B0C&color=E8E2D8&line=E6A15A&point=F4EBDD&area=true&hide_border=true" alt="Contribution activity" />
 
 </div>
 
-## 05 / Beyond the code
-
-I believe good digital work is more than making something function. It should be **useful, understandable, reliable, and thoughtfully designed**.
+---
 
 <div align="center">
 
-**Build with purpose. Design with care. Keep getting better.**
+### A SIMPLE PRINCIPLE
+
+# Make it useful. Make it clear. Make it better.
 
 <br/>
 
-<a href="https://mobinkabir.ir">🌐 Website</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/mobinkabir/">💼 LinkedIn</a>
+**Have an idea or want to collaborate?**
+
+<a href="https://mobinkabir.ir">mobinkabir.ir</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mobinkabir/">LinkedIn</a>
 
 <br/><br/>
 
-<sub>Thanks for visiting my profile. Feel free to explore, connect, or build something meaningful together.</sub>
+<sub>Thanks for being here.</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,55:123B73,100:080F1F&height=115&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0C&height=70&section=footer" />
 
 </div>
