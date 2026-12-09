@@ -61,16 +61,17 @@ text, tspan { white-space: pre; }
 <tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Persian, English</tspan>
 <tspan x="390" y="210" class="cc">. </tspan>
 <tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Focus.Web</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Web Development, WordPress, PWA</tspan>
-<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Focus.IT</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">Networking, System Administration</tspan>
-<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Focus.Design</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">UI/UX, Photoshop, Illustrator</tspan>
+<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Focus.Infrastructure</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Networking, Linux, Windows</tspan>
+<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Focus.Design</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">UI/UX, Graphic Design, Adobe Tools</tspan>
 <tspan x="390" y="290">- Contact</tspan> -——————————————————————————————————————————————-—-
 <tspan x="390" y="310" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">mobinkabir.ir</tspan>
 <tspan x="390" y="330" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">linkedin.com/in/mobinkabir</tspan>
 <tspan x="390" y="350" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">github.com/mobinkabir</tspan>
 <tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Project.Featured</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">digital-business-card</tspan>
-<tspan x="390" y="410">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
-<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">3</tspan> | <tspan class="key">Stars</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">1</tspan>
-<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Open Issues</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">0</tspan>
-<tspan x="390" y="490" class="cc">. </tspan><tspan class="key">Profile</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="addColor">Public</tspan>
+<tspan x="390" y="410">- Study Tracks</tspan> -——————————————————————————————————————————-—-
+<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Networking</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Network+</tspan>
+<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Cybersecurity</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Security+</tspan>
+<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Routing &amp; Switching</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">CCNA</tspan>
+<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Profile</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="addColor">Public</tspan>
 </text>
 </svg>
