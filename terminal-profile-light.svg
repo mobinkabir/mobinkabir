@@ -49,29 +49,29 @@ text, tspan { white-space: pre; }
 <tspan x="15" y="440" textLength="360" lengthAdjust="spacingAndGlyphs">HSMhH&amp;@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@&amp;BBH&amp;h333MHh553</tspan>
 <tspan x="15" y="450" textLength="360" lengthAdjust="spacingAndGlyphs">SSH5S9@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@&amp;h335535255</tspan>
 </text>
-<text x="390" y="30" fill="#24292f">
-<tspan x="390" y="30">mobinkabir@github</tspan> -——————————————————————————————————-—-
-<tspan x="390" y="50" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ........................................ </tspan><tspan class="value">Linux, Windows</tspan>
-<tspan x="390" y="70" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">Web Developer &amp; IT Specialist</tspan>
-<tspan x="390" y="90" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Mobin Kabir (mobinkabir.ir)</tspan>
-<tspan x="390" y="110" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">WordPress, VS Code, Photoshop, Illustrator</tspan>
-<tspan x="390" y="130" class="cc">. </tspan>
-<tspan x="390" y="150" class="cc">. </tspan><tspan class="key">Languages.Programming</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">PHP, Python, C++</tspan>
-<tspan x="390" y="170" class="cc">. </tspan><tspan class="key">Languages.Web</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">HTML, CSS, JavaScript</tspan>
-<tspan x="390" y="190" class="cc">. </tspan><tspan class="key">Languages.Real</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Persian, English</tspan>
-<tspan x="390" y="210" class="cc">. </tspan>
-<tspan x="390" y="230" class="cc">. </tspan><tspan class="key">Focus.Web</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Web Development, WordPress, PWA</tspan>
-<tspan x="390" y="250" class="cc">. </tspan><tspan class="key">Focus.Infrastructure</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">Networking, Linux, Windows</tspan>
-<tspan x="390" y="270" class="cc">. </tspan><tspan class="key">Focus.Design</tspan>:<tspan class="cc"> ............... </tspan><tspan class="value">UI/UX, Graphic Design, Adobe Tools</tspan>
-<tspan x="390" y="290">- Contact</tspan> -——————————————————————————————————————————————-—-
-<tspan x="390" y="310" class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">mobinkabir.ir</tspan>
-<tspan x="390" y="330" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">linkedin.com/in/mobinkabir</tspan>
-<tspan x="390" y="350" class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">github.com/mobinkabir</tspan>
-<tspan x="390" y="370" class="cc">. </tspan><tspan class="key">Project.Featured</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">digital-business-card</tspan>
-<tspan x="390" y="410">- Study Tracks</tspan> -——————————————————————————————————————————-—-
-<tspan x="390" y="430" class="cc">. </tspan><tspan class="key">Networking</tspan>:<tspan class="cc"> ............................ </tspan><tspan class="value">Network+</tspan>
-<tspan x="390" y="450" class="cc">. </tspan><tspan class="key">Cybersecurity</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="value">Security+</tspan>
-<tspan x="390" y="470" class="cc">. </tspan><tspan class="key">Routing &amp; Switching</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">CCNA</tspan>
-<tspan x="390" y="510" class="cc">. </tspan><tspan class="key">Profile</tspan>:<tspan class="cc"> ...................................... </tspan><tspan class="addColor">Public</tspan>
+<!-- Profile information panel -->
+<text x="390" y="30" fill="#24292f" font-size="14px">
+<tspan x="390" y="30">mobinkabir@github</tspan><tspan class="addColor">:~$ neofetch</tspan>
+<tspan x="390" y="54" class="cc">. </tspan><tspan class="key">OS</tspan><tspan class="cc">: </tspan><tspan class="value">Linux, Windows</tspan>
+<tspan x="390" y="74" class="cc">. </tspan><tspan class="key">Role</tspan><tspan class="cc">: </tspan><tspan class="value">Web Developer &amp; IT Specialist</tspan>
+<tspan x="390" y="94" class="cc">. </tspan><tspan class="key">Focus</tspan><tspan class="cc">: </tspan><tspan class="value">Web Development · IT Infrastructure · Design</tspan>
+<tspan x="390" y="118" class="cc">.</tspan>
+<tspan x="390" y="140" class="section">- TECH STACK</tspan>
+<tspan x="390" y="164" class="cc">. </tspan><tspan class="key">Web</tspan><tspan class="cc">: </tspan><tspan class="value">PHP · HTML · CSS · JavaScript · WordPress</tspan>
+<tspan x="390" y="184" class="cc">. </tspan><tspan class="key">Programming</tspan><tspan class="cc">: </tspan><tspan class="value">Python · C++</tspan>
+<tspan x="390" y="204" class="cc">. </tspan><tspan class="key">Design</tspan><tspan class="cc">: </tspan><tspan class="value">Photoshop · Illustrator</tspan>
+<tspan x="390" y="224" class="cc">. </tspan><tspan class="key">IT</tspan><tspan class="cc">: </tspan><tspan class="value">Networking · System Administration</tspan>
+<tspan x="390" y="256" class="section">- STUDY TRACKS</tspan>
+<tspan x="390" y="280" class="cc">. </tspan><tspan class="key">Networking</tspan><tspan class="cc">: </tspan><tspan class="value">CompTIA Network+</tspan>
+<tspan x="390" y="300" class="cc">. </tspan><tspan class="key">Cybersecurity</tspan><tspan class="cc">: </tspan><tspan class="value">CompTIA Security+</tspan>
+<tspan x="390" y="320" class="cc">. </tspan><tspan class="key">Routing</tspan><tspan class="cc">: </tspan><tspan class="value">Cisco CCNA</tspan>
+<tspan x="390" y="352" class="section">- FEATURED PROJECTS</tspan>
+<tspan x="390" y="376" class="cc">. </tspan><tspan class="key">Digital Business Card</tspan><tspan class="cc">: </tspan><tspan class="value">PHP · PWA · Admin Panel</tspan>
+<tspan x="390" y="396" class="cc">. </tspan><tspan class="key">CompTIA Course</tspan><tspan class="cc">: </tspan><tspan class="value">A+ V15 Persian Study Guide</tspan>
+<tspan x="390" y="428" class="section">- CONTACT</tspan>
+<tspan x="390" y="452" class="cc">. </tspan><tspan class="key">Website</tspan><tspan class="cc">: </tspan><tspan class="value">mobinkabir.ir</tspan>
+<tspan x="390" y="472" class="cc">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="cc">: </tspan><tspan class="value">linkedin.com/in/mobinkabir</tspan>
+<tspan x="390" y="492" class="cc">. </tspan><tspan class="key">GitHub</tspan><tspan class="cc">: </tspan><tspan class="value">github.com/mobinkabir</tspan>
+<tspan x="390" y="526" class="addColor">mobinkabir@github:~$</tspan>
 </text>
 </svg>
