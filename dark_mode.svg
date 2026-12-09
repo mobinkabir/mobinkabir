@@ -71,5 +71,5 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",mo
 <text x="557" y="634" class="stat-label">STARS</text><text id="stat_stars" x="616" y="636" class="stat-value">01</text>
 <line x1="674" y1="619" x2="674" y2="639" stroke="#30363d"/>
 <text x="696" y="634" class="stat-label">FOLLOWERS</text><text id="stat_followers" x="790" y="636" class="stat-value">00</text>
-<text x="1000" y="635" text-anchor="end" class="muted" font-size="9" letter-spacing="1">LIVE DATA</text>
+<text x="1000" y="635" text-anchor="end" class="muted" font-size="9" letter-spacing="1">AUTO SYNC</text>
 </svg>
