@@ -18,10 +18,10 @@ AVATAR_URL = "https://avatars.githubusercontent.com/u/304112376?v=4"
 WIDTH = 985
 HEIGHT = 550
 ASCII_X = 15
-ASCII_Y = 40
+ASCII_Y = 100
 ASCII_WIDTH = 360
 ASCII_COLS = 75
-ASCII_ROWS = 48
+ASCII_ROWS = 36
 ASCII_ROW_HEIGHT = 10
 
 # Ordered from bright/sparse to dark/dense, as in traditional photo-to-ASCII art.
@@ -42,9 +42,10 @@ def fetch_avatar() -> Image.Image:
 
 
 def make_ascii(image: Image.Image) -> list[str]:
-    # The visible character cells are taller than they are wide. Crop to the
-    # corresponding portrait ratio first, then sample the image to the grid.
-    target_ratio = (ASCII_COLS * 0.60) / (ASCII_ROWS * 1.0)
+    # The source avatar is square (1:1). Keep the full square image.
+    # SVG text cells are ~0.48 as wide as they are tall, so 75 columns x 36
+    # rows produce a visually square 360 x 360 ASCII image in the card.
+    target_ratio = 1.0
     width, height = image.size
     source_ratio = width / height
 
@@ -57,12 +58,13 @@ def make_ascii(image: Image.Image) -> list[str]:
         top = max(0, (height - crop_height) // 2)
         image = image.crop((0, top, width, top + crop_height))
 
-    image = ImageOps.fit(
-        image,
-        (ASCII_COLS, ASCII_ROWS),
-        method=Image.Resampling.LANCZOS,
-        centering=(0.50, 0.43),
-    )
+    side = min(image.size)
+    left = (image.width - side) // 2
+    top = (image.height - side) // 2
+    image = image.crop((left, top, left + side, top + side))
+    # Non-uniform pixel-grid dimensions compensate for the narrow monospace
+    # glyph cells; the rendered result remains square, not stretched.
+    image = image.resize((ASCII_COLS, ASCII_ROWS), Image.Resampling.LANCZOS)
     gray = ImageOps.grayscale(image)
     gray = ImageOps.autocontrast(gray, cutoff=1)
     gray = ImageEnhance.Contrast(gray).enhance(1.25)
