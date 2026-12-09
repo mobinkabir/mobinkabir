@@ -8,6 +8,7 @@
 .addColor { fill: #1a7f37; }
 .delColor { fill: #cf222e; }
 .cc { fill: #c2cfde; }
+.section { fill: #0969da; font-weight: bold; }
 text, tspan { white-space: pre; }
 </style>
 <rect width="985" height="550" fill="#f6f8fa" rx="15"/>
