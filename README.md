@@ -11,52 +11,34 @@
 
 </div>
 
-<table>
-  <tr>
-    <td width="34%" align="center" valign="middle">
-      <pre>
-███╗   ███╗██╗  ██╗
-████╗ ████║██║ ██╔╝
-██╔████╔██║█████╔╝
-██║╚██╔╝██║██╔═██╗
-██║ ╚═╝ ██║██║  ██╗
-╚═╝     ╚═╝╚═╝  ╚═╝
+<pre>
+███╗   ███╗██╗  ██╗        mobin@github
+████╗ ████║██║ ██╔╝        ──────────────────────────────
+██╔████╔██║█████╔╝         User       Mobin Kabir
+██║╚██╔╝██║██╔═██╗         Role       Web Developer &amp; IT Specialist
+██║ ╚═╝ ██║██║  ██╗        OS         Windows
+╚═╝     ╚═╝╚═╝  ╚═╝        Stack      HTML, CSS, PHP, WordPress
 
-M O B I N
-K A B I R
-      </pre>
-      <p><sub>mobinkabir / profile</sub></p>
-    </td>
-    <td valign="top">
-      <p><strong><code>SYSTEM</code></strong></p>
-      <table>
-        <tr><td><code>User</code></td><td>Mobin Kabir</td></tr>
-        <tr><td><code>Role</code></td><td>Web Developer &amp; IT Specialist</td></tr>
-        <tr><td><code>OS</code></td><td>Windows</td></tr>
-        <tr><td><code>Stack</code></td><td>HTML, CSS, PHP, WordPress</td></tr>
-        <tr><td><code>Languages</code></td><td>Python, C++, PHP</td></tr>
-        <tr><td><code>Tools</code></td><td>VS Code, Figma, Photoshop, Illustrator</td></tr>
-      </table>
-      <p><strong><code>FOCUS</code></strong></p>
-      <table>
-        <tr><td><code>Development</code></td><td>Web Development, Digital Products</td></tr>
-        <tr><td><code>Infrastructure</code></td><td>Networking, System Administration</td></tr>
-        <tr><td><code>Design</code></td><td>UI/UX, Visual Design</td></tr>
-        <tr><td><code>Security</code></td><td>Cybersecurity</td></tr>
-      </table>
-    </td>
-  </tr>
-</table>
+                           Languages  Python, C++, PHP
+M O B I N                  Tools      VS Code, Figma
+K A B I R                             Photoshop, Illustrator
 
-## <code>CONTACT</code>
+                           Focus      Web Development
+                                      Networking
+                                      System Administration
+                                      UI/UX and Visual Design
+                                      Cybersecurity
+</pre>
+
+## `CONTACT`
 
 | Channel | Link |
 |---|---|
-| <code>Website</code> | [mobinkabir.ir](https://mobinkabir.ir) |
-| <code>LinkedIn</code> | [linkedin.com/in/mobinkabir](https://www.linkedin.com/in/mobinkabir/) |
-| <code>GitHub</code> | [github.com/mobinkabir](https://github.com/mobinkabir) |
+| `Website` | [mobinkabir.ir](https://mobinkabir.ir) |
+| `LinkedIn` | [linkedin.com/in/mobinkabir](https://www.linkedin.com/in/mobinkabir/) |
+| `GitHub` | [github.com/mobinkabir](https://github.com/mobinkabir) |
 
-## <code>PROJECTS</code>
+## `PROJECTS`
 
 | Repository | Description |
 |---|---|
