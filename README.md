@@ -14,7 +14,7 @@
 <table>
   <tr>
     <td width="34%" align="center" valign="middle">
-<pre>
+      <pre>
 ███╗   ███╗██╗  ██╗
 ████╗ ████║██║ ██╔╝
 ██╔████╔██║█████╔╝
@@ -24,58 +24,44 @@
 
 M O B I N
 K A B I R
-</pre>
-      <sub>mobinkabir / profile</sub>
+      </pre>
+      <p><sub>mobinkabir / profile</sub></p>
     </td>
     <td valign="top">
-
-**`SYSTEM`**
-
-| Key | Value |
-|---|---|
-| `User` | Mobin Kabir |
-| `Role` | Web Developer & IT Specialist |
-| `OS` | Windows |
-| `Stack` | HTML, CSS, PHP, WordPress |
-| `Languages` | Python, C++, PHP |
-| `Tools` | VS Code, Figma, Photoshop, Illustrator |
-
-**`FOCUS`**
-
-| Area | Interests |
-|---|---|
-| `Development` | Web Development, Digital Products |
-| `Infrastructure` | Networking, System Administration |
-| `Design` | UI/UX, Visual Design |
-| `Security` | Cybersecurity |
-
+      <p><strong><code>SYSTEM</code></strong></p>
+      <table>
+        <tr><td><code>User</code></td><td>Mobin Kabir</td></tr>
+        <tr><td><code>Role</code></td><td>Web Developer &amp; IT Specialist</td></tr>
+        <tr><td><code>OS</code></td><td>Windows</td></tr>
+        <tr><td><code>Stack</code></td><td>HTML, CSS, PHP, WordPress</td></tr>
+        <tr><td><code>Languages</code></td><td>Python, C++, PHP</td></tr>
+        <tr><td><code>Tools</code></td><td>VS Code, Figma, Photoshop, Illustrator</td></tr>
+      </table>
+      <p><strong><code>FOCUS</code></strong></p>
+      <table>
+        <tr><td><code>Development</code></td><td>Web Development, Digital Products</td></tr>
+        <tr><td><code>Infrastructure</code></td><td>Networking, System Administration</td></tr>
+        <tr><td><code>Design</code></td><td>UI/UX, Visual Design</td></tr>
+        <tr><td><code>Security</code></td><td>Cybersecurity</td></tr>
+      </table>
     </td>
   </tr>
 </table>
 
-## `CONTACT`
+## <code>CONTACT</code>
 
-<table>
-  <tr>
-    <td width="22%"><code>Website</code></td>
-    <td><a href="https://mobinkabir.ir" target="_blank">mobinkabir.ir</a></td>
-  </tr>
-  <tr>
-    <td><code>LinkedIn</code></td>
-    <td><a href="https://www.linkedin.com/in/mobinkabir/" target="_blank">linkedin.com/in/mobinkabir</a></td>
-  </tr>
-  <tr>
-    <td><code>GitHub</code></td>
-    <td><a href="https://github.com/mobinkabir" target="_blank">github.com/mobinkabir</a></td>
-  </tr>
-</table>
+| Channel | Link |
+|---|---|
+| <code>Website</code> | [mobinkabir.ir](https://mobinkabir.ir) |
+| <code>LinkedIn</code> | [linkedin.com/in/mobinkabir](https://www.linkedin.com/in/mobinkabir/) |
+| <code>GitHub</code> | [github.com/mobinkabir](https://github.com/mobinkabir) |
 
-## `PROJECTS`
+## <code>PROJECTS</code>
 
 | Repository | Description |
 |---|---|
-| <a href="https://github.com/mobinkabir/digital-business-card">digital-business-card</a> | Self-hosted digital business card with a PHP admin panel and PWA support. |
-| <a href="https://github.com/mobinkabir/comptia-course">comptia-course</a> | CompTIA learning resources and study materials. |
+| [digital-business-card](https://github.com/mobinkabir/digital-business-card) | Self-hosted digital business card with a PHP admin panel and PWA support. |
+| [comptia-course](https://github.com/mobinkabir/comptia-course) | CompTIA learning resources and study materials. |
 
 <div align="center">
 
