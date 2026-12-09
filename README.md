@@ -25,33 +25,6 @@
 
 </div>
 
----
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mobinkabir/digital-business-card">Digital Business Card</a></h3>
-      <p>A self-hosted digital business card with a PHP admin panel, bilingual interface, JSON-based content management, and PWA support.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.1+">
-        <img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Vanilla JavaScript">
-        <img src="https://img.shields.io/badge/PWA-Supported-5A0FC8?style=flat-square" alt="PWA supported">
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mobinkabir/comptia-course">CompTIA Learning Resources</a></h3>
-      <p>A Persian-language learning repository. Its first release is a 173-page practical study guide for CompTIA A+ V15 (Core 1 and Core 2).</p>
-      <p>
-        <img src="https://img.shields.io/badge/CompTIA-A%2B%20V15-E34F26?style=flat-square" alt="CompTIA A+ V15">
-        <img src="https://img.shields.io/badge/Language-Persian-198754?style=flat-square" alt="Persian language">
-        <img src="https://img.shields.io/badge/Format-PDF-DC3545?style=flat-square" alt="PDF">
-      </p>
-    </td>
-  </tr>
-</table>
-
 ## Technologies & Tools
 
 <p align="center">
